@@ -12,7 +12,7 @@ Although cell annotations can be uploaded at the creation of a study, later anyo
 ![](https://github.com/TimothyTickle/annotation-documentation-dev)   
 
 ## 3. Go to the explore tab.   
-The study must have a cell ordination/scatter plot visualization to proceed). An example is shown below.   
+The study must have a cell ordination/scatter plot visualization to proceed. An example is shown below.   
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev)   
 
