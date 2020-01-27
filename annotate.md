@@ -5,7 +5,7 @@ Although cell annotations can be uploaded at the creation of a study, later anyo
 ## 1. Go to the Sigle Cell Portal.   
 [Click here](https://singlecell.broadinstitute.org/single_cell) and log in. You may log in with any Google-backed email including a Gmail account.  
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/create_account/00_home.png)   
 
 ## 2. Click on a [study](https://singlecell.broadinstitute.org/single_cell/study/SCP1).   
 
