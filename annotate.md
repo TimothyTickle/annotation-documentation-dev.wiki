@@ -2,7 +2,7 @@
 
 Although cell annotations can be uploaded at the creation of a study, later anyone viewing a created study can annotate and share cell groups (even if the study was not originally created by you). Try it for yourself!   
 
-## 1. Go to the Sigle Cell Portal.   
+## 1. Go to the Single Cell Portal.   
 [Click here](https://singlecell.broadinstitute.org/single_cell) and log in. You may log in with any Google-backed email including a Gmail account.  
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/create_account/00_home.png)   
@@ -82,13 +82,13 @@ Now select "My Annotations"
 
 ## 2. Managing Annotations   
 
-You should now have a listing of your annotations, information about those annotations, and buttons allowing you to manage your annotations. The "delete" button will allow you to delete your annotation (but not the associated study), and edit will allow you to change label names and share the annotation group. If you are the owner of both the annotation and the study it came from, you will have an option to publish the annotations. This will add the annotations to the original study making them (public, private, or shared based on the permissions of the study).  
+You should now have a listing of your annotations, information about those annotations, and buttons allowing you to manage your annotations. The **delete** button will allow you to delete your annotation (but not the associated study), and **edit** button will allow you to change label names and share the annotation group. If you are the owner of both the annotation and the study it came from, you will have an option to **publish** the annotations. This will add the annotations to the original study making them (public, private, or shared based on the permissions of the study).  
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/2-managing-annotations.png)   
 
 ## 3. Sharing Annotations
 
-To share an annotation, select "Share Study", then add the email of the person and the type of permission. View allows them to view the annotations, edit allows them to manage the annotation (eg. deleting, editing, sharing).   
+To share an annotation, select **Share Study**, then add the email of the person and the type of permission. "View" allows them to view the annotations, "edit" allows them to manage the annotation (eg. deleting, editing, sharing).   
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/3-sharing-annotations.png) 
 
