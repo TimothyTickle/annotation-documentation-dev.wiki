@@ -10,7 +10,7 @@
 
 ***Select Account.*** Select an existing Google account that is logged in or log into an account.
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/create_account/01_google_login.png)
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/create_account/01_select_account.png)
 
 ***Accept Permissions.*** In this process you will be made aware of a request to interact with Google billing and storage. This is due to the following functionality in the portal:
 
