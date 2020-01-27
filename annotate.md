@@ -28,45 +28,44 @@ The study must have a cell ordination/scatter plot visualization to proceed. An 
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/06-select-cells.png)   
 
-## 7. Using a lasso select the cells of interest.    
+## 7. Give the new group of labels a name.
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/07-lasso.png)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/07-label-group-name.png)   
 
-## 8. Give the new group of labels a name as well as the selected group of cells.   
+## 8. Using a lasso select the cells of interest.    
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/08-label-name.pn)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/08-lasso.png)   
 
-## 9. Continue to select cells if interested.    
-(by clicking on the plot again and using the lasso)   
+## 9. Give the new group of labels a name.   
+Name the selected cells. Continue selecting cells if interested, in this tutorial we stop at this point. To create additional groups, click on the plot to lasso another group and name after selection. Repeat as needed. **When done, name the unselected group of cells.**
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/09-lasso2-name.png)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/09-label.png)   
 
-## 10. Name the new selection of cells.   
-Continue selecting cells if interested, in this tutorial we stop at this point. When done, name the unselected group of cells.   
+## 10. Click "Create Annotations" to save the annotations.   
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/10-label2-name.pn)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/10-create-annotations.png)   
 
-## 11. Click "Create Annotations" to save the annotations.   
-
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/11-create-annotations.png)   
-
-## 12. Select your annotations.   
+## 11. Select your annotations.   
 
 Go to the explore tab, the easiest way to do this is to click on the "Summary" tab then the "Explore" tab. Select "view options" the name you gave the group of labels.   
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/12-view-options.png)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/11-view-options.png)   
 
 Select the new annotations you created.   
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/12-select-new-annotations.png)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/11-select-new-annotations.png)   
 
-## 13. View your annotations.   
+## 12. View your annotations.   
 
 These visualizations are private to you, only you may see them after logging in.   
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/13-view-new-annotations.png)  
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/12-view-new-annotations.png)  
 
-## 14. Using Expression to Make Labels.
+## 13. Using Expression to Make Labels.
+
+Label groups can also be used to capture cells from expression patterns. In this case, you would first query a gene to view expression and then use the lasso tool on the resulting scatter plot of expression (scatter tab).
+
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/13-expression-annotations.png) 
 
 # Sharing or Publishing Annotations   
 
