@@ -1,1 +1,2 @@
-1. [How to annotate cells and share](https://github.com/TimothyTickle/annotation-documentation-dev/wiki/annotate)
+1. [Creating an account](https://github.com/TimothyTickle/annotation-documentation-dev/wiki/Creating-an-Account)
+2. [How to annotate cells and share](https://github.com/TimothyTickle/annotation-documentation-dev/wiki/annotate)
