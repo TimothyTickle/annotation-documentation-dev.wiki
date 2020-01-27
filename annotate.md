@@ -3,7 +3,7 @@
 Although cell annotations can be uploaded at the creation of a study, later anyone viewing a created study can annotate and share cell groups (even if the study was not originally created by you). Try it for yourself!   
 
 ## 1. Go to the Sigle Cell Portal.   
-[Click here](https://singlecell.broadinstitute.org/single_cell) and log in.   
+[Click here](https://singlecell.broadinstitute.org/single_cell) and log in. You may log in with any Google-backed email including a Gmail account.  
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev)   
 
