@@ -1,6 +1,6 @@
 # Creating and sharing Single Cell Portal annotations
 
-You can annotate cell populations during or after the creation of a Single Cell Portal study. If a study already exist, anyone who can view the study can directly annotate cell groups using Single Cell Portal tools. Additionally, you can share these new annotations with other portal users. This document provides step-by-step instructions for annotating existing Single Cell Portal studies.
+You can annotate cell populations during or after the creation of a Single Cell Portal study. If a study already exists, anyone who can view the study can directly annotate cell groups using Single Cell Portal tools. Additionally, you can share these new annotations with other portal users. This document provides step-by-step instructions for annotating existing Single Cell Portal studies.
 
 ## Step-by-step instructions
 
