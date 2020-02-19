@@ -47,7 +47,7 @@ On the left of the page, you will be prompted to label the selected and unselect
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/09_Create_annotations_button.png)   
 
-### 11. Refresh the explore tab and select "View Options" gear icon.   
+### 11. Refresh the explore tab and select the "View Options" gear icon.   
 The easiest way to do this is to click on the "Summary" tab then the "Explore" tab. Select "View Options".      
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/10_view_options.png)   
