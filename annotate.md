@@ -30,7 +30,7 @@ This will open a list of advanced tools.
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/05_Select_cells.png)   
 
 ### 7. Label the group of annotations with a unique name.
-In this example, we write "Demo-two-groups".
+In this example, we write "demo-two-groups".
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/06_Annotations_group_name.png)   
 
@@ -39,7 +39,7 @@ In this example, we write "Demo-two-groups".
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/07_lasso.png)   
 
 ### 9. Label the selected and unselected cells.   
-On the left of the page, you will be prompted to label the selected and unselected cells. If you would like to lasso more cell populations, continue selecting cells. Each time you lasso a cell population, a new label option will appear to tleft. Repeat the process as needed. **When done, name the unselected group of cells.**
+On the left of the page, you will be prompted to label the selected and unselected cells. If you would like to lasso more cell populations, continue selecting cells. Each time you lasso a cell population, a new label option will appear to the left. Repeat the process as needed. **When done, name the unselected group of cells.**
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/08-label.png)   
 
@@ -53,14 +53,14 @@ The easiest way to do this is to click on the "Summary" tab then the "Explore" t
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/10_view_options.png)   
 
 ### 12. Click on the "Select Annotation" drop-down menu. 
-Select your annotation group (i.e. "Demo-two-groups").  
+Select your annotation group (i.e. "demo-two-groups").  
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/11_select_annotation)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/11_select_annotation.png)   
 
 ### 13. View the annotations.
 These visualizations are private to you, only you may see them after logging in.   
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/12_view_annotation)  
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/12_view_annotation.png)  
 
 ## Identify cell populations by gene expression.
 
@@ -94,7 +94,7 @@ You can share a study to which you've added annotations.
 ### 2.  Select the Share Study button.
 You will be prompted to add your collaborators email and a permission type. Note that "View" allows a collaborator to view the annotations and "Edit" allows them to manage the annotation (eg. deleting, editing, sharing).   
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/17_share_study) 
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/17_share_study.png) 
 
 ### 4. Select "Submit" to save the new permissions.
 
