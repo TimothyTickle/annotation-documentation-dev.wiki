@@ -68,7 +68,7 @@ You can identify cell populations using gene expression patterns. In this case, 
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/13-expression-annotations.png) 
 
-# Managing, sharing, and publishing Annotations   
+# Managing, sharing, and publishing annotations   
 
 Annotations are private and can only be seen by study page owners. You do have the option of deleting and sharing those annotations. 
 
