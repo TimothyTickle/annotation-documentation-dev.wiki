@@ -64,7 +64,13 @@ These visualizations are private to you, only you may see them after logging in.
 
 # Annotating cell populations by gene expression
 
-You can identify cell populations using gene expression patterns. In this case, you would first query a gene to view expression and then use the lasso tool on the resulting scatter plot of expression (scatter tab).
+You can identify cell populations using gene expression patterns. In this case, you would first query a gene to view expression and then use the lasso tool on the resulting scatter plot of expression.
+
+### 1. From the explore tab, go to the search bar and type in a gene of interest. 
+In the example below, we search for cells expressing the gene Gad2.
+
+### 2. Select the plot's scatter tab.
+You can then use a lasso or box to annotate the cells of interest, using the same steps described above.
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/13-expression-annotations.png) 
 
