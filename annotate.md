@@ -62,9 +62,9 @@ These visualizations are private to you, only you may see them after logging in.
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/12_view_annotation.png)  
 
-# Identifying cell populations by gene expression.
+# Annotating cell populations by gene expression
 
-You can also identify cell populations using gene expression patterns. In this case, you would first query a gene to view expression and then use the lasso tool on the resulting scatter plot of expression (scatter tab).
+You can identify cell populations using gene expression patterns. In this case, you would first query a gene to view expression and then use the lasso tool on the resulting scatter plot of expression (scatter tab).
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/13-expression-annotations.png) 
 
