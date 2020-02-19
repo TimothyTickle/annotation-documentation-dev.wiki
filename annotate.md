@@ -9,7 +9,7 @@ You can annotate cell populations during or after the creation of a Single Cell 
 ### 2. Click on the [study](https://singlecell.broadinstitute.org/single_cell/study/SCP1) you would like to annotate. 
 This will direct you to the Study Summary Page.
 
-![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/02-select-study.png)   
+![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/01_Single_cell_portal_welcome.png)   
 
 ### 3. Select the Explore tab at the top of the page.   
 Verify that the study has a cell ordination/scatter plot visualization to proceed. An example is shown below.   
