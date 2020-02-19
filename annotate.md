@@ -2,7 +2,7 @@
 
 You can annotate cell populations during or after the creation of a Single Cell Portal study. If a study already exists, anyone who can view the study can directly annotate cell groups using Single Cell Portal tools. Additionally, you can share these new annotations with other portal users. This document provides step-by-step instructions for annotating existing Single Cell Portal studies.
 
-## Step-by-step instructions
+## Creating annotations: Step-by-step instructions
 
 ### 1.  Log into [Single Cell Portal](https://singlecell.broadinstitute.org/single_cell) using your Google account. 
 
@@ -62,17 +62,17 @@ These visualizations are private to you, only you may see them after logging in.
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/12_view_annotation.png)  
 
-## Identify cell populations by gene expression.
+# Identifying cell populations by gene expression.
 
 You can also identify cell populations using gene expression patterns. In this case, you would first query a gene to view expression and then use the lasso tool on the resulting scatter plot of expression (scatter tab).
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/13-expression-annotations.png) 
 
-# Managing, Sharing, and Publishing Annotations   
+# Managing, sharing, and publishing Annotations   
 
 Annotations are private and can only be seen by study page owners. You do have the option of deleting and sharing those annotations. 
 
-## Accessing and Managing Annotations from Single Cell Portal
+## Accessing and managing annotations from Single Cell Portal
 
 ### 1. Select the profile drop-down menu in the upper right-hand corner.   
 
@@ -85,8 +85,7 @@ This will direct you to an annotations page with options edit, download, and pub
 
 The **delete** button will allow you to delete your annotation (but not the associated study), and **edit** button will allow you to change label names and share the annotation group. If you are the owner of both the annotation and the study it came from, you will have an option to **publish** the annotations. This will add the annotations to the original study and make them public, private, or shared based on the permissions of the study.  
 
-## Sharing Studies with Annotations
-
+## Sharing annotated studies 
 You can share a study to which you've added annotations. 
 
 ### 1. From the annotation list page, select the edit option for the annotations you want to share.
