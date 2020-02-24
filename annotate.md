@@ -102,6 +102,7 @@ You will be prompted to add your collaborator's email and a permission type. Not
 
 ### 4. Select "Submit" to save the new permissions.
 
-This concludes the cell annotation tutorial. For more questions, please email the [Single Cell Portal team](mailto:scp-support@broadinstitute.zendesk.com).
+# Questions and Feedback
+For questions or to provide feedback, please email the [Single Cell Portal team](mailto:scp-support@broadinstitute.zendesk.com).
 
 
