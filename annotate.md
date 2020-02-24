@@ -38,7 +38,7 @@ In this example, we write "demo-two-groups".
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/07_lasso.png)   
 
 ### 9. Label the selected and unselected cells.   
-On the left of the page, you will be prompted to label the selected and unselected cells. In this example, we select arbitrary cell an population and label them "Inner". If you would like to lasso more cell populations, continue selecting cells. Each time you lasso a cell population, a new label option will appear to the left. Repeat the process as needed. **When done, name the unselected group of cells.** Here, we label the unselected cells "periphery".
+On the left of the page, you will be prompted to label the selected and unselected cells. In this example, we select an arbitrary cell population and label it "inner". If you would like to lasso more cell populations, continue selecting cells. Each time you lasso a cell population, a new label option will appear to the left. Repeat the process as needed. **When done, name the unselected group of cells.** Here, we label the unselected cells "peripheral".
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/08-label.png)   
 
@@ -47,7 +47,7 @@ On the left of the page, you will be prompted to label the selected and unselect
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/09_Create_annotations_button.png)   
 
 ### 11. Refresh the explore tab and select the "View Options" gear icon.   
-The easiest way to do this is to click on the "Summary" tab then the "Explore" tab. Select "View Options".      
+The easiest way to refresh is to click on the "Summary" tab, then the "Explore" tab again. Then, select the "View Options" icon to the right of the page.    
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/10_view_options.png)   
 
@@ -66,7 +66,7 @@ These visualizations are private to you, only you may see them after logging in.
 You can identify cell populations using gene expression patterns. In this case, you would first query a gene to view expression and then use the lasso tool on the resulting scatter plot of expression.
 
 ### 1. From the explore tab, go to the search bar and type in a gene of interest. 
-In the example below, we search for cells expressing the gene Gad2.
+In the example below, we search for cells expressing the gene "Gad2".
 
 ### 2. Select the plot's scatter tab.
 You can then use a lasso or box to annotate the cells of interest, using the same steps described above.
@@ -84,11 +84,11 @@ Annotations are private and can only be seen by study page owners. You do have t
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/14_profile_dropdown.png)   
 
 ### 2. Select "My Annotations".
-This will direct you to an annotations page with options edit, download, and publish each set of annotations.
+This will direct you to an annotations page with options to edit, download, and publish each set of annotations.
    
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/16_My_annotations_page.png) 
 
-The **delete** button will allow you to delete your annotation (but not the associated study), and **edit** button will allow you to change label names and share the annotation group. If you are the owner of both the annotation and the study it came from, you will have an option to **publish** the annotations. This will add the annotations to the original study and make them public, private, or shared based on the permissions of the study.  
+The **delete** button allows you to delete your annotation (but not the associated study), and the **edit** button allows you to change label names and share the annotation group. If you are the owner of both the annotation and the study form which it came, you will have an option to **publish** the annotations. This will add the annotations to the original study and make them public, private, or shared based on the permissions of the study.  
 
 ## Sharing annotated studies 
 You can share a study to which you've added annotations. 
@@ -96,10 +96,12 @@ You can share a study to which you've added annotations.
 ### 1. From the annotation list page, select the edit option for the annotations you want to share.
 
 ### 2.  Select the Share Study button.
-You will be prompted to add your collaborators email and a permission type. Note that "View" allows a collaborator to view the annotations and "Edit" allows them to manage the annotation (eg. deleting, editing, sharing).   
+You will be prompted to add your collaborator's email and a permission type. Note that "View" allows a collaborator to view the annotations and "Edit" allows them to manage the annotation (eg. deleting, editing, sharing).   
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/17_share_study.png) 
 
 ### 4. Select "Submit" to save the new permissions.
+
+This concludes the cell annotation tutorial. For more questions, please email the [Single Cell Portal team](mailto:scp-support@broadinstitute.zendesk.com).
 
 
