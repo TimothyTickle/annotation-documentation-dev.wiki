@@ -11,13 +11,12 @@ This will direct you to the Study Summary Page.
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/01_Single_cell_portal_welcome.png)   
 
-### 3. Select the Explore tab at the top of the page.   
-Verify that the study has a cell ordination/scatter plot visualization to proceed.  
+### 3. Select the "Explore" tab at the top of the page.   
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/02_Summary_page.png)   
 
-### 4. Click on the three bar drop-down menu to the left of the page. 
-This will open a list of advanced tools.    
+### 4. Verify that the study's Explore page has a cell ordination/scatter plot visualization. 
+This plot will be necessary for making the annotations. If it exists, proceed by selecting the three, horizontal bar drop-down menu to the left of the page. This will open a list of advanced tools.    
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/03_Explore_tab_menu.png)   
 
@@ -39,7 +38,7 @@ In this example, we write "demo-two-groups".
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/07_lasso.png)   
 
 ### 9. Label the selected and unselected cells.   
-On the left of the page, you will be prompted to label the selected and unselected cells. If you would like to lasso more cell populations, continue selecting cells. Each time you lasso a cell population, a new label option will appear to the left. Repeat the process as needed. **When done, name the unselected group of cells.**
+On the left of the page, you will be prompted to label the selected and unselected cells. In this example, we select arbitrary cell an population and label them "Inner". If you would like to lasso more cell populations, continue selecting cells. Each time you lasso a cell population, a new label option will appear to the left. Repeat the process as needed. **When done, name the unselected group of cells.** Here, we label the unselected cells "periphery".
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/08-label.png)   
 
