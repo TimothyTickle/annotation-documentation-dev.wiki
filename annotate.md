@@ -12,7 +12,7 @@ This will direct you to the Study Summary Page.
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/01_Single_cell_portal_welcome.png)   
 
 ### 3. Select the Explore tab at the top of the page.   
-Verify that the study has a cell ordination/scatter plot visualization to proceed. An example is shown below.   
+Verify that the study has a cell ordination/scatter plot visualization to proceed.  
 
 ![](https://github.com/TimothyTickle/annotation-documentation-dev/blob/master/site_figures/annotate/02_Summary_page.png)   
 
